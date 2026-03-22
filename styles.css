@@ -1,0 +1,223 @@
+body {
+    font-family: Montserrat;
+    font-size: 16px;
+    color: #070E38;
+}
+
+.container_main {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100vh;
+}
+.info {
+    background-color: #070E38;
+    color: #FFFFFF;
+    width: 607px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    width: 186px;
+    height: 35px;
+    margin: 70px 112px;
+    align-self: flex-start;
+}
+
+.info_item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 450px;
+    height: 100vh;
+    align-self: center;
+    justify-content: end;
+}
+
+p {
+   font-size: 24px; 
+   margin-bottom: 5px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0px;
+}
+
+li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+li::before {
+    content: url(check-circle.svg);
+    margin-right: 5px;
+}
+
+.registration {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-self: center;
+    gap: 10px;
+    width: 400px;
+    margin: 0 auto;  
+}
+
+h1 {
+    text-align: center;
+}
+
+#name {
+    display: block;
+    width: 100%;
+    border: 1px solid #E8E8E8;
+    border-radius: 68px;
+    padding: 12px 24px;
+}
+
+#surname {
+    display: block;
+    width: 100%;
+    border: 1px solid #E8E8E8;
+    border-radius: 68px;
+    padding: 12px 24px;
+}
+
+#tel {
+    display: block;
+    width: 100%;
+    border: 1px solid #E8E8E8;
+    border-radius: 68px;
+    padding: 12px 24px;
+}
+
+#email {
+    display: block;
+    width: 100%;
+    border: 1px solid #E8E8E8;
+    border-radius: 68px;
+    padding: 12px 24px;
+}
+
+#password {
+    display: block;
+    width: 100%;
+    border: 1px solid #E8E8E8;
+    border-radius: 68px;
+    padding: 12px 24px;
+}
+
+#confirm_password {
+    display: block;
+    width: 100%;
+    border: 1px solid #E8E8E8;
+    border-radius: 68px;
+    padding: 12px 24px;
+}
+
+.checkbox {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+
+button {
+    width: 100%;
+    align-self: center;
+    border: 1px solid #FF941A;
+    background-color: #FF941A;
+    border-radius: 68px;
+    padding: 12px 24px;
+    color: #E8E8E8;
+    font-family: Montserrat;
+    font-weight: bold;
+}
+
+button:hover {
+    text-decoration: underline;
+}
+
+.new_user {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    justify-self: flex-end;
+    margin-top: auto;
+    align-items: center;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 68px;
+    padding: 12px 24px;
+    font-size: 14px;
+}
+
+.new_user a {
+    color: #FF941A;
+    text-decoration: none;
+}
+
+.mobile-logo {
+    display: none;
+}
+
+@media (min-width: 767px) and
+(max-width: 1024px) {
+  
+  .info {
+    display: none;
+  }
+
+  .registration {
+    display: flex;
+    width: 80%;
+    justify-content: flex-start;
+  }
+  
+  button {
+    align-self: center;
+  }
+
+  .mobile-logo {
+    display: block;
+    align-self: flex-start;
+    width: 150px;
+    margin-bottom: 24px;
+  }
+
+  .registration h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+}
+
+
+@media (max-width: 767px) {
+
+.info {
+    display: none;
+}
+.mobile-logo {
+    align-self: flex-start;
+    display: block;
+    width: 150px;
+    margin-top: 0;
+  }
+
+.registration {
+    width: 100%;
+    height: auto;
+    justify-content: center; 
+}
+  h1 {
+    text-align: center;
+  }
+}
